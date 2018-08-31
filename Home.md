@@ -31,4 +31,5 @@ PropertyField<ComponentName>(targetProperty, {...})
 | version | description |
 |---|---|
 | 0.9.0 | Initial version No Framework and React Framework support |
+| 0.9.2 | NPM package fix to include subgenerators folders |
 
