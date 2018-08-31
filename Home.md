@@ -15,7 +15,7 @@ yo spfx-proppane-control
 
 ## Adding the Control to the Property Pane
 Add the control to the property pane using helper function from `PropertyField<ComponentName>ts` file:
-```typscript
+```typescript
 import { PropertyFieldComponentName } from '../../propertyFields/<componentName>/PropertyField<ComponentName>';
 //...
 protected getPropertyPaneConfiguration(): IPropertyPaneConfiguration {
