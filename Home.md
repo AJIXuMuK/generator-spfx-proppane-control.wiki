@@ -1,6 +1,6 @@
 Welcome to the Yeoman generator for SharePoint Framework Property Pane Controls!
 
-## Usage
+## Adding New Property Pane Control to the Web Part Project
 This is not a standalone generator and should be used for the SharePoint Framework projects that were previously scaffolded using SPFx generators: `yo @microsoft/sharepoint`
 
 * install the generator globally
@@ -12,6 +12,18 @@ npm i -g generator-spfx-proppane-control
 yo spfx-proppane-control
 ``` 
 * follow the prompts from the generator
+
+## Adding the Control to the Property Pane
+Add the control to the property pane using helper function from `PropertyField<ComponentName>ts` file:
+```typscript
+import { PropertyFieldComponentName } from '../../propertyFields/<componentName>/PropertyField<ComponentName>';
+//...
+protected getPropertyPaneConfiguration(): IPropertyPaneConfiguration {
+//...
+PropertyField<ComponentName>(targetProperty, {...})
+}
+```
+
 
 ## Versions
 | version | description |
