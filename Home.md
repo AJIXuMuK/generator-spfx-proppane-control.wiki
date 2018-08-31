@@ -23,7 +23,9 @@ protected getPropertyPaneConfiguration(): IPropertyPaneConfiguration {
 PropertyField<ComponentName>(targetProperty, {...})
 }
 ```
-
+## Available Frameworks Options
+* [No Framework](https://github.com/AJIXuMuK/generator-spfx-proppane-control/wiki/No-Framework)
+* [React](https://github.com/AJIXuMuK/generator-spfx-proppane-control/wiki/No-Framework)
 
 ## Versions
 | version | description |
