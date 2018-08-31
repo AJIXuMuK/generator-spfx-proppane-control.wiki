@@ -1,10 +1,7 @@
 Welcome to the Yeoman generator for SharePoint Framework Property Pane Controls!
 
 ## Usage
-This is not a standalone generator and should be used for the SharePoint Framework projects that were previously scaffolded using SPFx generators.
-```
-yo @microsoft/sharepoint
-```
+This is not a standalone generator and should be used for the SharePoint Framework projects that were previously scaffolded using SPFx generators: `yo @microsoft/sharepoint`
 
 * install the generator globally
 ```
