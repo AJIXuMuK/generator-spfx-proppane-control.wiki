@@ -8,4 +8,4 @@ Next files are added to the folder:
 * `IPropertyField<ComponentName>Host.ts` - contains props and state interfaces for the React component
 * `PropertyField<ComponentName>Host.tsx` - contains implementations of the React component. Use this file to add custom component's logic.
 
-Additionally, the generator with "React" options selected is checking if needed react dependencies are installed and install them if not.
+Additionally, the generator with "React" options selected checks if needed react dependencies are installed and installs them if not.
