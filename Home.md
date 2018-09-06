@@ -32,5 +32,5 @@ PropertyField<ComponentName>(targetProperty, {...})
 |---|---|
 | 0.9.0 | Initial version No Framework and React Framework support |
 | 0.9.2 | NPM package fix to include subgenerators folders |
-| 0.9.3 | Vue.js support |
+| 1.0.0 | Vue.js support |
 
