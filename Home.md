@@ -34,5 +34,5 @@ PropertyField<ComponentName>(targetProperty, {...})
 | 0.9.0 | Initial version No Framework and React Framework support |
 | 0.9.2 | NPM package fix to include subgenerators folders |
 | 1.0.0 | Vue.js support |
-| 1.1.0 | * Fix for Vue.js SFC with no code splitting * Support of Yarn and pnpm package managers |
+| 1.1.0 | 1. Fix for Vue.js SFC with no code splitting<br>2. Support of Yarn and pnpm package managers |
 
